@@ -1,0 +1,97 @@
+# My Pup: Dog Care, Diet & AI (mypupdogcare.com)
+
+> Comprehensive bilingual (English & Polish) canine nutrition, food toxicity, breed care, and preventive health resource paired with the 100% ad-free Android mobile application "My Pup: Dog Care, Diet & AI" (Polish edition: "Mój psiak: Dieta, Zdrowie i AI").
+
+## Core Pages & Interactive Tools
+- Global English Home & Dog Food Calculator (lbs / oz / cups / kg / g): https://mypupdogcare.com/
+- Polish Home & Dog Food Calculator (Mój psiak — PL): https://mypupdogcare.com/pl/
+- Privacy Policy (EN / PL): https://mypupdogcare.com/privacy.html
+- XML Sitemap (397 URLs): https://mypupdogcare.com/sitemap.xml
+
+## Official Mobile App (Google Play — 100% Ad-Free, Free Starter Pack + Optional One-Time Lifetime PRO, No Subscription)
+- **My Pup: Dog Care, Diet & AI** (English) / **Mój psiak: Dieta, Zdrowie i AI** (Polish)
+  - Google Play (Global English): https://play.google.com/store/apps/details?id=com.seba7802.zywieniepsa&hl=en
+  - Google Play (Polish): https://play.google.com/store/apps/details?id=com.seba7802.zywieniepsa&hl=pl
+  - Package ID: `com.seba7802.zywieniepsa`
+  - Key Features: FEDIAF Dog Calorie & Portion Calculator, 85 Safe vs Toxic Human Foods Index, 55 Canine Symptoms & Diseases Encyclopedia, Emergency First Aid Kit (SOS), 37 Dog Breed Profiles, Tick/Flea/Deworming Reminders, Printable PDF Veterinary Medical Card, Virtual AI Vet Advisor & AI Dog Food Ingredient Scanner.
+
+## Popular "Can Dogs Eat...?" Food Safety Guides (85 Total)
+- Can Dogs Eat Carrot? (Safe): https://mypupdogcare.com/foods/carrot-steamed-puree.html
+- Can Dogs Eat Cooked Pumpkin? (Superfood): https://mypupdogcare.com/foods/cooked-pumpkin.html
+- Can Dogs Eat Cooked Zucchini? (Safe): https://mypupdogcare.com/foods/cooked-zucchini.html
+- Can Dogs Eat Cooked Sweet Potato? (Safe): https://mypupdogcare.com/foods/cooked-sweet-potato.html
+- Can Dogs Eat Broccoli? (Moderation): https://mypupdogcare.com/foods/broccoli-steamed.html
+- Can Dogs Eat Fresh Cucumber? (Safe): https://mypupdogcare.com/foods/fresh-cucumber.html
+- Can Dogs Eat Cooked Red Beet? (Safe): https://mypupdogcare.com/foods/cooked-red-beet.html
+- Can Dogs Eat Green Beans? (Safe): https://mypupdogcare.com/foods/green-beans-cooked.html
+- Can Dogs Eat Parsley & Root? (Safe): https://mypupdogcare.com/foods/parsley-root.html
+- Can Dogs Eat Celery? (Safe): https://mypupdogcare.com/foods/celery-cooked-chopped.html
+- Can Dogs Eat Cauliflower? (Small amounts): https://mypupdogcare.com/foods/cauliflower-steamed.html
+- Can Dogs Eat Boiled Turkey Breast? (Safe): https://mypupdogcare.com/foods/boiled-turkey-breast.html
+- Can Dogs Eat Boiled Rabbit? (Superfood): https://mypupdogcare.com/foods/boiled-rabbit.html
+- Can Dogs Eat Cooked Lamb? (Safe): https://mypupdogcare.com/foods/cooked-lamb.html
+- Can Dogs Eat Cooked Salmon? (Omega-3): https://mypupdogcare.com/foods/cooked-salmon-boneless.html
+- Can Dogs Eat Lean Beef? (Safe): https://mypupdogcare.com/foods/lean-beef-cooked.html
+- Can Dogs Eat Steamed Cod? (Safe): https://mypupdogcare.com/foods/steamed-cod.html
+- Can Dogs Eat Cooked Egg Yolk? (Biotin): https://mypupdogcare.com/foods/cooked-egg-yolk.html
+- Can Dogs Eat Beef Heart? (Taurine): https://mypupdogcare.com/foods/beef-heart-lean.html
+- Can Dogs Eat Cooked Liver? (Small portions): https://mypupdogcare.com/foods/cooked-liver.html
+- Can Dogs Eat Duck Breast? (Palatable): https://mypupdogcare.com/foods/duck-breast-skinless.html
+- Can Dogs Eat Venison? (Hypoallergenic): https://mypupdogcare.com/foods/venison-deer.html
+- Can Dogs Eat Low-fat Cottage Cheese? (Calcium): https://mypupdogcare.com/foods/low-fat-cottage-cheese.html
+- Can Dogs Eat Plain Unsweetened Yogurt? (Probiotic): https://mypupdogcare.com/foods/plain-unsweetened-yogurt.html
+- Can Dogs Eat Grated Apple? (Safe): https://mypupdogcare.com/foods/grated-apple-seedless.html
+- Can Dogs Eat Fresh Banana? (Safe): https://mypupdogcare.com/foods/fresh-banana.html
+- Can Dogs Eat Blueberries? (Superfood): https://mypupdogcare.com/foods/blueberries.html
+- Can Dogs Eat Watermelon? (Safe): https://mypupdogcare.com/foods/watermelon-seedless.html
+- Can Dogs Eat Fresh Raspberries? (Safe): https://mypupdogcare.com/foods/fresh-raspberries.html
+- Can Dogs Eat Pear? (Safe): https://mypupdogcare.com/foods/pear-seedless.html
+
+## Urgent First Aid SOS & Canine Symptom Guides (75 Total)
+- 1. Choking / Bone in Throat: https://mypupdogcare.com/health/choking-bone-in-throat.html
+- 2. Chocolate or Xylitol Ingestion: https://mypupdogcare.com/health/chocolate-or-xylitol-ingestion.html
+- 3. Heatstroke (Overheating): https://mypupdogcare.com/health/heatstroke-overheating.html
+- 4. Gastric Torsion / Bloat (GDV): https://mypupdogcare.com/health/gastric-torsion-bloat-gdv.html
+- 5. Wasp / Bee Sting: https://mypupdogcare.com/health/wasp-bee-sting.html
+- 6. Poisoning (Activated Charcoal Dose): https://mypupdogcare.com/health/poisoning-activated-charcoal-dose.html
+- Ear Shaking & Scratching (Otitis externa): https://mypupdogcare.com/health/ear-shaking-scratching-otitis-externa.html
+- Scooting (Impacted Anal Glands): https://mypupdogcare.com/health/scooting-impacted-anal-glands.html
+- Blood in Stool (Hematochezia vs Melena): https://mypupdogcare.com/health/blood-in-stool-hematochezia-vs-melena.html
+- Morning Bile Vomiting (BRS): https://mypupdogcare.com/health/morning-bile-vomiting-brs.html
+- Reverse Sneezing: https://mypupdogcare.com/health/reverse-sneezing.html
+- Tracheal Collapse (Goose-honk cough): https://mypupdogcare.com/health/tracheal-collapse-goose-honk-cough.html
+- Patellar Luxation (Skipping on 3 legs): https://mypupdogcare.com/health/patellar-luxation-skipping-on-3-legs.html
+- Pale or Yellow Gums & Lethargy: https://mypupdogcare.com/health/pale-or-yellow-gums-lethargy.html
+- Excessive Thirst & Urination (PU/PD): https://mypupdogcare.com/health/excessive-thirst-urination-pu-pd.html
+- Rusty Tear Stains & Watery Eyes: https://mypupdogcare.com/health/rusty-tear-stains-watery-eyes.html
+- Paw Licking & Skin Itching: https://mypupdogcare.com/health/paw-licking-skin-itching.html
+- Dehydration Test (Skin Tent): https://mypupdogcare.com/health/dehydration-test-skin-tent.html
+- Pyometra (Uterine Infection): https://mypupdogcare.com/health/pyometra-uterine-infection.html
+- Parvovirus (CPV-2): https://mypupdogcare.com/health/parvovirus-cpv-2.html
+- Canine Distemper (CDV): https://mypupdogcare.com/health/canine-distemper-cdv.html
+- Kennel Cough (Bordetella): https://mypupdogcare.com/health/kennel-cough-bordetella.html
+- Babesiosis (Tick-borne Protozoa): https://mypupdogcare.com/health/babesiosis-tick-borne-protozoa.html
+- Lyme Disease & Anaplasmosis: https://mypupdogcare.com/health/lyme-disease-anaplasmosis.html
+- Leptospirosis (Puddle/Rodent Bacteria): https://mypupdogcare.com/health/leptospirosis-puddle-rodent-bacteria.html
+
+## Dog Breed Care & Nutrition Profiles (37 Total)
+- Shih Tzu Care & Diet: https://mypupdogcare.com/breeds/shih-tzu.html
+- Maltese Care & Diet: https://mypupdogcare.com/breeds/maltese.html
+- French Bulldog Care & Diet: https://mypupdogcare.com/breeds/french-bulldog.html
+- Yorkshire Terrier Care & Diet: https://mypupdogcare.com/breeds/yorkshire-terrier.html
+- Pug Care & Diet: https://mypupdogcare.com/breeds/pug.html
+- Cavalier King Charles Care & Diet: https://mypupdogcare.com/breeds/cavalier-king-charles.html
+- Chihuahua Care & Diet: https://mypupdogcare.com/breeds/chihuahua.html
+- Pomeranian / Toy Spitz Care & Diet: https://mypupdogcare.com/breeds/pomeranian-toy-spitz.html
+- Toy / Miniature Poodle Care & Diet: https://mypupdogcare.com/breeds/toy-miniature-poodle.html
+- Pembroke Welsh Corgi Care & Diet: https://mypupdogcare.com/breeds/pembroke-welsh-corgi.html
+- Dachshund Care & Diet: https://mypupdogcare.com/breeds/dachshund.html
+- Westie Care & Diet: https://mypupdogcare.com/breeds/westie.html
+- Jack Russell Terrier Care & Diet: https://mypupdogcare.com/breeds/jack-russell-terrier.html
+- Bichon Frise Care & Diet: https://mypupdogcare.com/breeds/bichon-frise.html
+- Boston Terrier Care & Diet: https://mypupdogcare.com/breeds/boston-terrier.html
+- Polish Lowland Sheepdog Care & Diet: https://mypupdogcare.com/breeds/polish-lowland-sheepdog.html
+- Tatra Shepherd Dog Care & Diet: https://mypupdogcare.com/breeds/tatra-shepherd-dog.html
+- Polish Hunting Dog Care & Diet: https://mypupdogcare.com/breeds/polish-hunting-dog.html
+- Polish Hound Care & Diet: https://mypupdogcare.com/breeds/polish-hound.html
+- Polish Hunting Spaniel Care & Diet: https://mypupdogcare.com/breeds/polish-hunting-spaniel.html
