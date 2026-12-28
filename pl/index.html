@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mój psiak: Dieta, Zdrowie i AI • Kalkulator Karmy, Produkty Toksyczne i Poradnik Zdrowia</title>
+  <meta name="description" content="Darmowy kalkulator porcji i kalorii karmy dla psa (FEDIAF), baza 85 produktów ('Czy pies może jeść...?'), 75 poradników zdrowia i pierwszej pomocy SOS oraz 37 ras. Pobierz aplikację Mój psiak w Google Play — 0 reklam!" />
+  <link rel="canonical" href="https://mypupdogcare.com/pl/" />
+  <link rel="alternate" hreflang="en" href="https://mypupdogcare.com/" />
+  <link rel="alternate" hreflang="pl" href="https://mypupdogcare.com/pl/" />
+  <link rel="alternate" hreflang="x-default" href="https://mypupdogcare.com/" />
+  <link rel="icon" type="image/png" href="../images/icon.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Mój psiak: Dieta, Zdrowie i AI","url":"https://mypupdogcare.com/pl/","inLanguage":"pl"},{"@type":"SoftwareApplication","name":"Mój psiak: Dieta, Zdrowie i AI","operatingSystem":"Android","applicationCategory":"HealthApplication","inLanguage":["pl","en"],"description":"Polska aplikacja dla właścicieli psów bez reklam: kalkulator porcji i kalorii karmy FEDIAF, baza 85 bezpiecznych i toksycznych produktów, 55 chorób i objawów, apteczka pierwszej pomocy SOS, 37 ras, Karta Medyczna PDF oraz Doradca AI.","url":"https://play.google.com/store/apps/details?id=com.seba7802.zywieniepsa&hl=pl","downloadUrl":"https://play.google.com/store/apps/details?id=com.seba7802.zywieniepsa&hl=pl","image":"https://mypupdogcare.com/images/icon.png"}]}</script>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../pl/index.html">
+        <img src="../images/icon.png" alt="Mój psiak: Dieta, Zdrowie i AI" />
+        <span>Mój psiak: Dieta, Zdrowie i AI</span>
+      </a>
+      <nav class="nav-links" aria-label="Nawigacja główna">
+        <a class="nav-pill" href="../pl/index.html#calculator">⚖️ Kalkulator</a>
+        <a class="nav-pill" href="../pl/index.html#foods-section">🥦 Produkty (85)</a>
+        <a class="nav-pill" href="../pl/index.html#health-section">🩺 Zdrowie i SOS (75)</a>
+        <a class="nav-pill" href="../pl/index.html#breeds-section">🐕 Rasy (37)</a>
+        <a class="nav-pill lang" href="../index.html">🇬🇧🇺🇸 EN</a>
+        <a class="nav-pill cta" href="https://play.google.com/store/apps/details?id=com.seba7802.zywieniepsa&hl=pl" target="_blank" rel="noopener">📲 Google Play</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-top">
+        <img class="hero-icon" src="../images/icon.png" alt="Mój psiak: Dieta, Zdrowie i AI" />
+        <div style="flex: 1; min-width: 260px;">
+          <span class="hero-badge">🐾 0 Reklam • Dane prywatnie w telefonie • Bez subskrypcji</span>
+          <h1>Mój psiak: Kalkulator Karmy, Bezpieczne Produkty, Zdrowie i AI</h1>
+          <p>
+            Oblicz dokładną dzienną porcję karmy w gramach, sprawdź <strong>85 bezpiecznych i toksycznych produktów</strong> dla psa oraz korzystaj z <strong>75 poradników objawów, pielęgnacji i pierwszej pomocy SOS</strong> w aplikacji <strong>Mój psiak: Dieta, Zdrowie i AI</strong>.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-play" href="https://play.google.com/store/apps/details?id=com.seba7802.zywieniepsa&hl=pl" target="_blank" rel="noopener">📲 Pobierz „Mój psiak” z Google Play</a>
+            <a class="btn btn-ghost" href="#calculator">⚖️ Kalkulator karmy (kg / g)</a>
+            <a class="btn btn-ghost" href="#foods-section">🥦 Czy pies może jeść...? (85)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="honest-banner">
+      💡 <strong>Uczciwe zasady bez abonamentu:</strong> Aplikacja <strong>Mój psiak</strong> działa w <strong>100% bez reklam</strong> i oferuje darmowy pakiet na start (kalkulator karmy, wybrane produkty, apteczkę SOS, przypomnienia i startowe pytania do AI). Pełną bazę wszystkich 85 produktów, 81 kart klinicznych, Kartę Medyczną PDF i nielimitowanego Doradcę AI odblokujesz opcjonalnie <strong>jednorazowym zakupem Pakietu PRO — na zawsze, bez miesięcznej subskrypcji</strong>.
+    </div>
+
+    <!-- KALKULATOR KARMY PL -->
+    <section id="calculator" class="section card calc-card">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+        <div>
+          <h2 class="section-title">⚖️ Kalkulator Porcji i Kalorii Karmy dla Psa (Normy FEDIAF)</h2>
+          <p class="section-sub" style="margin-bottom: 0;">Wpisz wagę psa i wybierz etap życia, aby obliczyć dzienne zapotrzebowanie na kalorie, gramy karmy i wodę.</p>
+        </div>
+        <div class="unit-toggle">
+          <button type="button" id="unit-kg" class="unit-btn active">🇵🇱 kg / g</button>
+          <button type="button" id="unit-lbs" class="unit-btn">🇺🇸🇬🇧 lbs / oz</button>
+        </div>
+      </div>
+
+      <div class="calc-grid">
+        <div>
+          <label id="weight-unit-label" class="field-label" for="calc-weight">Waga psa (kg):</label>
+          <input id="calc-weight" class="input" type="number" min="0.5" max="95" step="0.5" value="10" />
+        </div>
+        <div>
+          <label class="field-label" for="calc-stage">Wiek i aktywność psa:</label>
+          <select id="calc-stage" class="input">
+            <option value="puppy_young">🍼 Młody szczeniak (2–4 miesiące)</option>
+            <option value="puppy_mid">🐾 Rosnący szczeniak / Junior (5–12 mies.)</option>
+            <option value="adult_neutered" selected>🐕 Dorosły pies (po kastracji / umiarkowany ruch)</option>
+            <option value="adult_active">⚡ Aktywny dorosły pies (niekastrowany / dużo ruchu)</option>
+            <option value="weight_loss">📉 Redukcja wagi (pies z nadwagą)</option>
+            <option value="senior">🧓 Pies Senior (powyżej 7–8 lat)</option>
+            <option value="nursing">🤰 Suczka w późnej ciąży / karmiąca</option>
+          </select>
+        </div>
+        <div>
+          <label class="field-label" for="calc-density">Rodzaj podawanej karmy:</label>
+          <select id="calc-density" class="input">
+            <option value="370" selected>🥣 Sucha karma (~370 kcal / 100g)</option>
+            <option value="105">🥫 Mokra karma z puszki (~105 kcal / 100g)</option>
+            <option value="150">🥩 Jedzenie gotowane / BARF (~150 kcal / 100g)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="results-grid">
+        <div class="res-box kcal">
+          <div class="res-label">🔥 Kalorie dziennie</div>
+          <div id="res-kcal" class="res-val">630 kcal</div>
+          <div class="res-note">Łącznie ze smakołykami (max 10% diety)</div>
+        </div>
+        <div class="res-box portion">
+          <div class="res-label">🥣 Dzienna porcja karmy</div>
+          <div id="res-portion" class="res-val">170 g / dzień</div>
+          <div id="res-portion-sub" class="res-note">Podziel na zalecaną liczbę posiłków</div>
+        </div>
+        <div class="res-box water">
+          <div class="res-label">💧 Zapotrzebowanie na wodę</div>
+          <div id="res-water" class="res-val">550 ml</div>
+          <div id="res-water-sub" class="res-note">Świeża woda w misce przez cały dzień</div>
+        </div>
+        <div class="res-box meals">
+          <div class="res-label">⏰ Liczba posiłków</div>
+          <div id="res-meals" class="res-val">2 posiłki dziennie</div>
+          <div class="res-note">Odpoczynek po jedzeniu chroni przed skrętem żołądka</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 85 PRODUKTÓW PL -->
+    <section id="foods-section" class="section">
+      <h2 class="section-title">🥦 Czy pies może jeść...? Baza 85 bezpiecznych i toksycznych produktów</h2>
+      <p class="section-sub">Wyszukaj dowolny produkt — kliknij kartę, aby przeczytać dokładne dawkowanie i ostrzeżenia:</p>
+      <div class="filter-bar">
+        <input data-search class="input" style="max-width: 340px;" type="search" placeholder="Szukaj produktu (np. dynia, winogrona, ksylitol, łosoś)..." />
+        <button type="button" class="chip active" data-filter="all">Wszystkie (85)</button>
+        <button type="button" class="chip" data-filter="safe">✅ Bezpieczne</button>
+        <button type="button" class="chip" data-filter="amber">⚠️ Ostrożnie</button>
+        <button type="button" class="chip" data-filter="toxic">⛔ Toksyczne</button>
+        <span data-count style="font-size: 0.85rem; color: var(--muted);"></span>
+      </div>
+      <div class="items-grid">
+        <a class="item-card" data-item data-status="safe" href="produkty/marchewka-puree.html">
+          <div class="item-head"><span class="item-icon">🥕</span><span class="status-pill safe">Bezpieczna</span></div>
+          <h3>Czy pies może jeść: Marchewka?</h3>
+          <p>Pierwsze warzywo dla szczeniaka – beta-karoten i błonnik</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/dynia-gotowana.html">
+          <div class="item-head"><span class="item-icon">🎃</span><span class="status-pill safe">Superfood</span></div>
+          <h3>Czy pies może jeść: Dynia Gotowana?</h3>
+          <p>Złoty środek na trawienie – reguluje biegunki i zaparcia</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/cukinia-gotowana.html">
+          <div class="item-head"><span class="item-icon">🥒</span><span class="status-pill safe">Bezpieczna</span></div>
+          <h3>Czy pies może jeść: Cukinia Gotowana?</h3>
+          <p>Delikatna dla jelit, bogata w potas i witaminę C</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/batat-gotowany.html">
+          <div class="item-head"><span class="item-icon">🍠</span><span class="status-pill safe">Bezpieczny</span></div>
+          <h3>Czy pies może jeść: Batat Gotowany?</h3>
+          <p>Zastrzyk energii bez glutenu (tylko po ugotowaniu!)</p>
+        </a>
+        <a class="item-card" data-item data-status="amber" href="produkty/brokul-gotowany.html">
+          <div class="item-head"><span class="item-icon">🥦</span><span class="status-pill amber">Umiar</span></div>
+          <h3>Czy pies może jeść: Brokuł?</h3>
+          <p>Bogaty w antyoksydanty, ale uwaga na izotiocyjaniany</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/ogorek-swiezy.html">
+          <div class="item-head"><span class="item-icon">🥒</span><span class="status-pill safe">Bezpieczny</span></div>
+          <h3>Czy pies może jeść: Ogórek Świeży?</h3>
+          <p>Idealny w upały – 96% wody, zero tłuszczu</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/burak-czerwony.html">
+          <div class="item-head"><span class="item-icon">🥗</span><span class="status-pill safe">Bezpieczny</span></div>
+          <h3>Czy pies może jeść: Burak Czerwony?</h3>
+          <p>Krwinki, żelazo i kwas foliowy</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/fasolka-szparagowa.html">
+          <div class="item-head"><span class="item-icon">🥢</span><span class="status-pill safe">Bezpieczna</span></div>
+          <h3>Czy pies może jeść: Fasolka Szparagowa?</h3>
+          <p>Błonnik i żelazo – sytość bez nadmiaru kalorii</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/pietruszka-nac.html">
+          <div class="item-head"><span class="item-icon">🌿</span><span class="status-pill safe">Bezpieczna</span></div>
+          <h3>Czy pies może jeść: Pietruszka &amp; Nać?</h3>
+          <p>Naturalnie odświeża oddech, źródło witaminy C i żelaza</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/seler-korzeniowy-i-naciowy.html">
+          <div class="item-head"><span class="item-icon">🥬</span><span class="status-pill safe">Bezpieczny</span></div>
+          <h3>Czy pies może jeść: Seler korzeniowy i naciowy?</h3>
+          <p>Witaminy A, C, K oraz wsparcie układu moczowego</p>
+        </a>
+        <a class="item-card" data-item data-status="amber" href="produkty/kalafior-gotowany.html">
+          <div class="item-head"><span class="item-icon">🥦</span><span class="status-pill amber">W małych ilościach</span></div>
+          <h3>Czy pies może jeść: Kalafior?</h3>
+          <p>Delikatne różyczki gotowane na parze</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/indyk-gotowany.html">
+          <div class="item-head"><span class="item-icon">🦃</span><span class="status-pill safe">Bezpieczne</span></div>
+          <h3>Czy pies może jeść: Indyk Gotowany?</h3>
+          <p>Pierwsze delikatne, hipoalergiczne mięso</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/krolik-gotowany.html">
+          <div class="item-head"><span class="item-icon">🐇</span><span class="status-pill safe">Superfood</span></div>
+          <h3>Czy pies może jeść: Królik Gotowany?</h3>
+          <p>Monoproteina o najwyższej strawności dla alergików</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/jagniecina-gotowana.html">
+          <div class="item-head"><span class="item-icon">🐑</span><span class="status-pill safe">Bezpieczne</span></div>
+          <h3>Czy pies może jeść: Jagnięcina Gotowana?</h3>
+          <p>Bogata w energię, cynk, witaminy B i L-karnitynę</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/losos-gotowany-bez-osci.html">
+          <div class="item-head"><span class="item-icon">🐟</span><span class="status-pill safe">Omega-3</span></div>
+          <h3>Czy pies może jeść: Łosoś Gotowany?</h3>
+          <p>Kwasy EPA i DHA na lśniącą sierść i mózg</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/wolowina-chuda.html">
+          <div class="item-head"><span class="item-icon">🥩</span><span class="status-pill safe">Bezpieczna</span></div>
+          <h3>Czy pies może jeść: Wołowina Chuda?</h3>
+          <p>Białko, żelazo hemowe, kreatyna i witamina B12</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/dorsz-na-parze.html">
+          <div class="item-head"><span class="item-icon">🐠</span><span class="status-pill safe">Bezpieczny</span></div>
+          <h3>Czy pies może jeść: Dorsz na parze?</h3>
+          <p>Chude i delikatne białko, minimalna zawartość tłuszczu</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/zoltko-jaja-gotowane.html">
+          <div class="item-head"><span class="item-icon">🥚</span><span class="status-pill safe">Biotyna</span></div>
+          <h3>Czy pies może jeść: Żółtko Jaja?</h3>
+          <p>Bomba witaminowa – lecytyna, biotyna i witaminy A, D, E, K</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/serce-wolowe-chude.html">
+          <div class="item-head"><span class="item-icon">❤️</span><span class="status-pill safe">Tauryna</span></div>
+          <h3>Czy pies może jeść: Serce Wołowe?</h3>
+          <p>Tauryna i koenzym Q10 dla mocnego mięśnia sercowego</p>
+        </a>
+        <a class="item-card" data-item data-status="amber" href="produkty/watrobka-gotowana.html">
+          <div class="item-head"><span class="item-icon">🍖</span><span class="status-pill amber">Małe porcje</span></div>
+          <h3>Czy pies może jeść: Wątróbka Gotowana?</h3>
+          <p>Skarbnica witaminy A i żelaza – podawaj z umiarem</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/piers-z-kaczki-bez-skory.html">
+          <div class="item-head"><span class="item-icon">🦆</span><span class="status-pill safe">Smakowita</span></div>
+          <h3>Czy pies może jeść: Pierś z Kaczki?</h3>
+          <p>Aromatyczne mięso bogate w żelazo i selen</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/dziczyzna-sarnina-jelen.html">
+          <div class="item-head"><span class="item-icon">🦌</span><span class="status-pill safe">Hipoalergiczna</span></div>
+          <h3>Czy pies może jeść: Dziczyzna?</h3>
+          <p>Czyste mięso bez antybiotyków dla psów z alergią</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/twarog-chudy.html">
+          <div class="item-head"><span class="item-icon">🧀</span><span class="status-pill safe">Wapń &amp; Białko</span></div>
+          <h3>Czy pies może jeść: Twaróg Chudy?</h3>
+          <p>Białko kazeinowe przy niskiej zawartości laktozy</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/jogurt-naturalny-bez-cukru.html">
+          <div class="item-head"><span class="item-icon">🥛</span><span class="status-pill safe">Probiotyk</span></div>
+          <h3>Czy pies może jeść: Jogurt Naturalny?</h3>
+          <p>Żywe kultury bakterii kwasu mlekowego dla jelit</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/jablko-tarte-bez-pestek.html">
+          <div class="item-head"><span class="item-icon">🍏</span><span class="status-pill safe">Bezpieczne</span></div>
+          <h3>Czy pies może jeść: Jabłko Tarte?</h3>
+          <p>Pektyny, błonnik i witamina C (usuń gniazdo nasienne!)</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/banan-swiezy.html">
+          <div class="item-head"><span class="item-icon">🍌</span><span class="status-pill safe">Bezpieczny</span></div>
+          <h3>Czy pies może jeść: Banan Świeży?</h3>
+          <p>Potas, magnez i witamina B6 – słodka nagroda</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/borowki-amerykanskie.html">
+          <div class="item-head"><span class="item-icon">🫐</span><span class="status-pill safe">Superfood</span></div>
+          <h3>Czy pies może jeść: Borówki Amerykańskie?</h3>
+          <p>Antyoksydanty chroniące mózg, wzrok i układ moczowy</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/arbuz-miazsz-bez-pestek.html">
+          <div class="item-head"><span class="item-icon">🍉</span><span class="status-pill safe">Bezpieczny</span></div>
+          <h3>Czy pies może jeść: Arbuz Miąższ?</h3>
+          <p>Nawodnienie 92% i likopen – orzeźwienie w lecie</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/maliny-swieze.html">
+          <div class="item-head"><span class="item-icon">🍓</span><span class="status-pill safe">Bezpieczne</span></div>
+          <h3>Czy pies może jeść: Maliny Świeże?</h3>
+          <p>Właściwości przeciwzapalne i witamina C</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/gruszka-bez-pestek.html">
+          <div class="item-head"><span class="item-icon">🍐</span><span class="status-pill safe">Bezpieczna</span></div>
+          <h3>Czy pies może jeść: Gruszka?</h3>
+          <p>Delikatna przekąska bogata w witaminę C i K</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/truskawki-swieze.html">
+          <div class="item-head"><span class="item-icon">🍓</span><span class="status-pill safe">Bezpieczne</span></div>
+          <h3>Czy pies może jeść: Truskawki Świeże?</h3>
+          <p>Enzymy (kwas jabłkowy) wspomagające czyszczenie zębów</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/zurawina-na-pecherz.html">
+          <div class="item-head"><span class="item-icon">🍒</span><span class="status-pill safe">Na pęcherz</span></div>
+          <h3>Czy pies może jeść: Żurawina?</h3>
+          <p>Zakwasza mocz i chroni pęcherz przed bakteriami E. coli</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/melon-miazsz-bez-pestek.html">
+          <div class="item-head"><span class="item-icon">🍈</span><span class="status-pill safe">Bezpieczny</span></div>
+          <h3>Czy pies może jeść: Melon?</h3>
+          <p>Beta-karoten, potas i doskonałe nawodnienie</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/olej-z-lososia-omega-3.html">
+          <div class="item-head"><span class="item-icon">🫗</span><span class="status-pill safe">Superfood</span></div>
+          <h3>Czy pies może jeść: Olej z Łososia?</h3>
+          <p>Kwasy EPA &amp; DHA – błyszcząca sierść, odporność i mózg</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/siemie-lniane-odwar.html">
+          <div class="item-head"><span class="item-icon">🌾</span><span class="status-pill safe">Osłonowe</span></div>
+          <h3>Czy pies może jeść: Siemię Lniane?</h3>
+          <p>Tarcza dla żołądka – śluzy roślinne przy podrażnieniach</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/czystek-przeciw-kleszczom.html">
+          <div class="item-head"><span class="item-icon">🌸</span><span class="status-pill safe">Naturalna tarcza</span></div>
+          <h3>Czy pies może jeść: Czystek?</h3>
+          <p>Polifenole – wsparcie odporności i naturalna bariera zapachowa</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/drozdze-browarnicze-yeast.html">
+          <div class="item-head"><span class="item-icon">🍺</span><span class="status-pill safe">Biotyna</span></div>
+          <h3>Czy pies może jeść: Drożdże Browarnicze?</h3>
+          <p>Kompleks witamin grupy B, cynk i biotyna na gęsty włos</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/algi-morskie-kelp.html">
+          <div class="item-head"><span class="item-icon">🌿</span><span class="status-pill safe">Na kamień</span></div>
+          <h3>Czy pies może jeść: Algi Morskie?</h3>
+          <p>Naturalny jod, redukcja kamienia nazębnego i pigmentacja nosa</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/ryz-bialy-rozgotowany.html">
+          <div class="item-head"><span class="item-icon">🍚</span><span class="status-pill safe">Dieta lekkostrawna</span></div>
+          <h3>Czy pies może jeść: Ryż Biały Rozgotowany?</h3>
+          <p>Kleik ryżowy wiążący wodę w jelitach przy rewolucjach</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/ostropest-plamisty-sylimaryna.html">
+          <div class="item-head"><span class="item-icon">🌱</span><span class="status-pill safe">Wątroba</span></div>
+          <h3>Czy pies może jeść: Ostropest Plamisty?</h3>
+          <p>Regeneracja i detoksykacja komórek wątroby</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/czekolada-kakao.html">
+          <div class="item-head"><span class="item-icon">🍫</span><span class="status-pill toxic">Trucizna</span></div>
+          <h3>Czy pies może jeść: Czekolada &amp; Kakao?</h3>
+          <p>Teobromina – śmiertelny paraliż serca i układu nerwowego</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/winogrona-rodzynki.html">
+          <div class="item-head"><span class="item-icon">🍇</span><span class="status-pill toxic">Trucizna</span></div>
+          <h3>Czy pies może jeść: Winogrona &amp; Rodzynki?</h3>
+          <p>Kwas winowy – ostra, bezmoczowa niewydolność nerek</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/cebula-czosnek-por-szczypior.html">
+          <div class="item-head"><span class="item-icon">🧅</span><span class="status-pill toxic">Trucizna</span></div>
+          <h3>Czy pies może jeść: Cebula, Czosnek, Por &amp; Szczypior?</h3>
+          <p>Tiosiarczany – rozpad krwinek czerwonych (anemia hemolityczna)</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/ksylitol-slodzik-brzozowy.html">
+          <div class="item-head"><span class="item-icon">🍬</span><span class="status-pill toxic">Trucizna</span></div>
+          <h3>Czy pies może jeść: Ksylitol?</h3>
+          <p>Wyrzut insuliny, hipoglikemia i martwica wątroby</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/awokado-owoc-i-pestka.html">
+          <div class="item-head"><span class="item-icon">🥑</span><span class="status-pill toxic">Trucizna</span></div>
+          <h3>Czy pies może jeść: Awokado?</h3>
+          <p>Toksyczna persyna – obrzęk płuc i zapalenie mięśnia sercowego</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/orzechy-makadamia.html">
+          <div class="item-head"><span class="item-icon">🥜</span><span class="status-pill toxic">Trucizna</span></div>
+          <h3>Czy pies może jeść: Orzechy Makadamia?</h3>
+          <p>Neurotoksyna – paraliż i niedowład tylnych łap</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/gotowane-i-pieczone-kosci.html">
+          <div class="item-head"><span class="item-icon">🦴</span><span class="status-pill toxic">Zagrożenie</span></div>
+          <h3>Czy pies może jeść: Gotowane i Pieczone Kości?</h3>
+          <p>Pękają w ostre igły kostne dziurawiące żołądek i jelita</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/pestki-owocow-pestkowych.html">
+          <div class="item-head"><span class="item-icon">🍑</span><span class="status-pill toxic">Trucizna</span></div>
+          <h3>Czy pies może jeść: Pestki Owoców Pestkowych?</h3>
+          <p>Wiśnie, czereśnie, morele, śliwki – amigdalina i cyjanowodór</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/ciasto-drozdzowe-surowe.html">
+          <div class="item-head"><span class="item-icon">🍞</span><span class="status-pill toxic">Trucizna</span></div>
+          <h3>Czy pies może jeść: Ciasto Drożdżowe?</h3>
+          <p>Rozszerzenie żołądka i zatrucie alkoholem etylowym</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/kofeina-kawa-energetyki.html">
+          <div class="item-head"><span class="item-icon">☕</span><span class="status-pill toxic">Trucizna</span></div>
+          <h3>Czy pies może jeść: Kofeina, Kawa &amp; Energetyki?</h3>
+          <p>Metyloksantyny – migotanie komór, drgawki i zapaść</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/chmiel-piwo-alkohol.html">
+          <div class="item-head"><span class="item-icon">🍺</span><span class="status-pill toxic">Trucizna</span></div>
+          <h3>Czy pies może jeść: Chmiel, Piwo &amp; Alkohol?</h3>
+          <p>Hipertermia złośliwa i uszkodzenie mózgu oraz wątroby</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/grzyby-lesne-solanina-surowy-ziemniak.html">
+          <div class="item-head"><span class="item-icon">🍄</span><span class="status-pill toxic">Trucizna</span></div>
+          <h3>Czy pies może jeść: Grzyby Leśne &amp; Solanina?</h3>
+          <p>Amatoksyny i solanina – ostra martwica wątroby i nerek</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/kapusta-kiszona-naturalny-probiotyk-sos.html">
+          <div class="item-head"><span class="item-icon">🥬</span><span class="status-pill safe">Probiotyk &amp; SOS</span></div>
+          <h3>Czy pies może jeść: Kapusta Kiszona?</h3>
+          <p>Bakterie kwasu mlekowego + ratunek przy połknięciu ostrego przedmiotu</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/kalarepa-gotowana-na-parze.html">
+          <div class="item-head"><span class="item-icon">🥗</span><span class="status-pill safe">Bezpieczna</span></div>
+          <h3>Czy pies może jeść: Kalarepa?</h3>
+          <p>Witamina C, potas, wapń i magnez – delikatna dla brzuszka</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/szparagi-zielone-gotowane.html">
+          <div class="item-head"><span class="item-icon">🎋</span><span class="status-pill safe">Witaminy K &amp; B9</span></div>
+          <h3>Czy pies może jeść: Szparagi Zielone?</h3>
+          <p>Kwas foliowy, witaminy A, C, K oraz prebiotyczna inulina</p>
+        </a>
+        <a class="item-card" data-item data-status="amber" href="produkty/szpinak-blanszowany-w-malej-ilosci.html">
+          <div class="item-head"><span class="item-icon">🍃</span><span class="status-pill amber">Szczawiany!</span></div>
+          <h3>Czy pies może jeść: Szpinak?</h3>
+          <p>Dużo żelaza i kwasu foliowego, ale zawiera szczawiany wiążące wapń</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/groszek-zielony-mlody-gotowany.html">
+          <div class="item-head"><span class="item-icon">🫛</span><span class="status-pill safe">Białko roślinne</span></div>
+          <h3>Czy pies może jeść: Groszek Zielony?</h3>
+          <p>Luteina na wzrok, witaminy z grupy B oraz cynk</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/brukiew-i-rzepa-gotowana.html">
+          <div class="item-head"><span class="item-icon">🥔</span><span class="status-pill safe">Niski IG</span></div>
+          <h3>Czy pies może jeść: Brukiew i Rzepa?</h3>
+          <p>Doskonały zamiennik ziemniaka o niskim indeksie glikemicznym</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/pasternak-korzen-gotowany.html">
+          <div class="item-head"><span class="item-icon">🥕</span><span class="status-pill safe">Lekkostrawny</span></div>
+          <h3>Czy pies może jeść: Pasternak?</h3>
+          <p>Łagodniejszy od pietruszki – działa rozkurczowo na jelita</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/papryka-czerwona-slodka-bez-skorki.html">
+          <div class="item-head"><span class="item-icon">🫑</span><span class="status-pill safe">Witamina C</span></div>
+          <h3>Czy pies może jeść: Papryka Czerwona Słodka?</h3>
+          <p>Rekordowa dawka beta-karotenu i witaminy C (tylko słodka!)</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/konina-chuda-gotowana-puszka-100.html">
+          <div class="item-head"><span class="item-icon">🐴</span><span class="status-pill safe">Nr 1 dla Alergików</span></div>
+          <h3>Czy pies może jeść: Konina Chuda?</h3>
+          <p>Najczystsza monoproteina lecznicza przy ciężkich alergiach i AZS</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/mieso-ze-strusia.html">
+          <div class="item-head"><span class="item-icon">🪶</span><span class="status-pill safe">Egzotyczne &amp; Chude</span></div>
+          <h3>Czy pies może jeść: Mięso ze Strusia?</h3>
+          <p>Mniej niż 2% tłuszczu i ekstremalnie dużo żelaza – idealne na trzustkę</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/przepiorka-jajka-przepiorcze.html">
+          <div class="item-head"><span class="item-icon">🐦</span><span class="status-pill safe">Super-Białko</span></div>
+          <h3>Czy pies może jeść: Przepiórka &amp; Jajka Przepiórcze?</h3>
+          <p>Hipoalergiczne jaja bogate w żelazo, fosfor i aminokwasy egzogenne</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/zwacze-wolowe-nieczyszczone-zielone.html">
+          <div class="item-head"><span class="item-icon">🥩</span><span class="status-pill safe">Enzymy &amp; Flora</span></div>
+          <h3>Czy pies może jeść: Żwacze Wołowe?</h3>
+          <p>Naturalny lek na zjadanie odchodów (koprofagię) i florę jelit</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/szprotki-i-sledzie-baltyckie-gotowane-suszone.html">
+          <div class="item-head"><span class="item-icon">🐟</span><span class="status-pill safe">Omega-3 &amp; Wit. D</span></div>
+          <h3>Czy pies może jeść: Szprotki i Śledzie Bałtyckie?</h3>
+          <p>Małe ryby krótkożyjące – wolne od metali ciężkich i pełne EPA/DHA</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/suszone-pluca-i-tchawice-wolowe-jagniece.html">
+          <div class="item-head"><span class="item-icon">🦴</span><span class="status-pill safe">Kolagen &amp; Gryzak</span></div>
+          <h3>Czy pies może jeść: Suszone Płuca i Tchawice Wołowe / Jagnięce?</h3>
+          <p>Naturalny kolagen i chondroityna na stawy oraz masaż dziąseł przy ząbkowaniu</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/mleko-kozie-twarog-kozi.html">
+          <div class="item-head"><span class="item-icon">🐐</span><span class="status-pill safe">Łagodne A2</span></div>
+          <h3>Czy pies może jeść: Mleko Kozie &amp; Twaróg Kozi?</h3>
+          <p>Kazeina A2 i drobne kuleczki tłuszczowe – nie powoduje biegunek jak mleko krowie</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/kefir-naturalny-i-maslanka.html">
+          <div class="item-head"><span class="item-icon">🥛</span><span class="status-pill safe">Mikrobiom</span></div>
+          <h3>Czy pies może jeść: Kefir Naturalny i Maślanka?</h3>
+          <p>Naturalne bakterie probiotyczne odbudowujące jelita po odrobaczaniu</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/ananas-swiezy-bez-puszki-i-syropu.html">
+          <div class="item-head"><span class="item-icon">🍍</span><span class="status-pill safe">Enzym Bromelaina</span></div>
+          <h3>Czy pies może jeść: Ananas Świeży?</h3>
+          <p>Zawiera bromelainę ułatwiającą trawienie białek i zwalczającą koprofagię</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/jezyny-lesne-i-ogrodowe.html">
+          <div class="item-head"><span class="item-icon">🫐</span><span class="status-pill safe">Antocyjany</span></div>
+          <h3>Czy pies może jeść: Jeżyny Leśne i Ogrodowe?</h3>
+          <p>Ciemne barwniki roślinne chroniące serce i siatkówkę oka</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/kiwi-dojrzale-obrane-ze-skorki.html">
+          <div class="item-head"><span class="item-icon">🥝</span><span class="status-pill safe">Enzym Aktynidyna</span></div>
+          <h3>Czy pies może jeść: Kiwi Dojrzałe?</h3>
+          <p>Więcej witaminy C niż w cytrusach + enzym wspomagający żołądek</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/kokos-wiorki-olej-kokosowy-mct.html">
+          <div class="item-head"><span class="item-icon">🥥</span><span class="status-pill safe">Kwasy MCT</span></div>
+          <h3>Czy pies może jeść: Kokos, Wiórki &amp; Olej Kokosowy?</h3>
+          <p>Kwas laurynowy o działaniu przeciwbakteryjnym, przeciwgrzybiczym i na mózg</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/brzoskwinia-nektarynka-bez-pestki.html">
+          <div class="item-head"><span class="item-icon">🍑</span><span class="status-pill safe">Miąższ bezpieczny</span></div>
+          <h3>Czy pies może jeść: Brzoskwinia &amp; Nektarynka?</h3>
+          <p>Soczysty miąższ pełen witaminy A, ale pestka jest śmiertelnie groźna</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/morela-swieza-miazsz-bez-pestki.html">
+          <div class="item-head"><span class="item-icon">🟠</span><span class="status-pill safe">Potas &amp; Beta-karoten</span></div>
+          <h3>Czy pies może jeść: Morela Świeża?</h3>
+          <p>Wspiera pracę mięśnia sercowego dzięki wysokiej zawartości potasu</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/papaja-mango-bez-pestki-i-skorki.html">
+          <div class="item-head"><span class="item-icon">🥭</span><span class="status-pill safe">Enzym Papaina</span></div>
+          <h3>Czy pies może jeść: Papaja &amp; Mango?</h3>
+          <p>Papaina łagodzi nadkwasotę, wzdęcia i wspiera trzustkę psa</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/dzika-roza-maczka-z-owocow.html">
+          <div class="item-head"><span class="item-icon">🌹</span><span class="status-pill safe">Stawy &amp; Wit. C</span></div>
+          <h3>Czy pies może jeść: Dzika Róża?</h3>
+          <p>Galaktolipidy chroniące chrząstkę stawową + przyswajanie kolagenu</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/czarci-pazur-harpagophytum.html">
+          <div class="item-head"><span class="item-icon">🌿</span><span class="status-pill safe">Na ból stawów</span></div>
+          <h3>Czy pies może jeść: Czarci Pazur?</h3>
+          <p>Naturalny środek przeciwzapalny i przeciwbólowy przy zwichnięciu rzepki i artrozie</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/babka-plesznik-i-jajowata-psyllium.html">
+          <div class="item-head"><span class="item-icon">🌾</span><span class="status-pill safe">Zatoki odbytowe!</span></div>
+          <h3>Czy pies może jeść: Babka Płesznik i Jajowata?</h3>
+          <p>Zagęszcza stolec, dzięki czemu gruczoły okołoodbytowe opróżniają się same!</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/kolagen-hydrolizowany-maczka-ze-skorupek-jaj.html">
+          <div class="item-head"><span class="item-icon">🦴</span><span class="status-pill safe">Kości &amp; Rzepki</span></div>
+          <h3>Czy pies może jeść: Kolagen Hydrolizowany &amp; Mączka ze Skorupek Jaj?</h3>
+          <p>Budulec ścięgien, więzadeł kolanowych i chrząstki usznej</p>
+        </a>
+        <a class="item-card" data-item data-status="safe" href="produkty/malza-nowozelandzka-perna-canaliculus.html">
+          <div class="item-head"><span class="item-icon">🦪</span><span class="status-pill safe">Maź stawowa</span></div>
+          <h3>Czy pies może jeść: Małża Nowozelandzka?</h3>
+          <p>Naturalne glikozaminoglikany (GAG) zagęszczające płyn stawowy</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/biale-kosci-prasowane-ze-skory-rawhide.html">
+          <div class="item-head"><span class="item-icon">🦴</span><span class="status-pill toxic">Ryzyko uduszenia!</span></div>
+          <h3>Czy pies może jeść: Białe Kości Prasowane ze Skóry?</h3>
+          <p>Wybielane chlorem i klejone chemicznie – po namoknięciu zaklejają przełyk!</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/sol-kuchenna-paluszki-chipsy-wedliny.html">
+          <div class="item-head"><span class="item-icon">🧂</span><span class="status-pill toxic">Obrzęk mózgu</span></div>
+          <h3>Czy pies może jeść: Sól Kuchenna, Paluszki, Chipsy &amp; Wędliny?</h3>
+          <p>Zatrucie jonami sodu (hipernatremia), drgawki, uszkodzenie nerek i serca</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/surowe-bialko-jaja-kurzego-awidyna.html">
+          <div class="item-head"><span class="item-icon">🥚</span><span class="status-pill toxic">Niszczy biotynę</span></div>
+          <h3>Czy pies może jeść: Surowe Białko Jaja Kurzego?</h3>
+          <p>Zawiera awidynę blokującą witaminę B7 (wypadanie sierści i łupież)</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/galka-muszkatolowa-cynamon-kasja-ostre-przyprawy.html">
+          <div class="item-head"><span class="item-icon">🌶️</span><span class="status-pill toxic">Neurotoksyna</span></div>
+          <h3>Czy pies może jeść: Gałka Muszkatołowa, Cynamon Kasja &amp; Ostre Przyprawy?</h3>
+          <p>Mirystycyna i kumaryna – halucynacje, tachykardia, drgawki i krwotoki</p>
+        </a>
+        <a class="item-card" data-item data-status="toxic" href="produkty/rosliny-doniczkowe-monstera-aloes-dracena-tulipan-difenbachia.html">
+          <div class="item-head"><span class="item-icon">🪴</span><span class="status-pill toxic">Poparzenie pyska!</span></div>
+          <h3>Czy pies może jeść: Rośliny Doniczkowe?</h3>
+          <p>Igły szczawianu wapnia i saponiny – obrzęk języka, duszność i krwawa biegunka</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ZDROWIE I SOS PL -->
+    <section id="health-section" class="section">
+      <h2 class="section-title">🩺 Pierwsza Pomoc SOS, Objawy Chorób i Pielęgnacja (75)</h2>
+      <p class="section-sub">Szybkie instrukcje ratunkowe, encyklopedia 55 objawów oraz higiena oczu, uszu, łapek i zębów:</p>
+      <div class="filter-bar">
+        <input data-search class="input" style="max-width: 340px;" type="search" placeholder="Szukaj objawu lub zabiegu (np. kleszcz, giardia, ucho, skręt)..." />
+        <button type="button" class="chip active" data-filter="all">Wszystkie (75)</button>
+        <button type="button" class="chip" data-filter="sos">🚨 Apteczka SOS</button>
+        <button type="button" class="chip" data-filter="symptoms">⚠️ Objawy (55)</button>
+        <button type="button" class="chip" data-filter="grooming">✂️ Pielęgnacja</button>
+        <span data-count style="font-size: 0.85rem; color: var(--muted);"></span>
+      </div>
+      <div class="items-grid">
+        <a class="item-card" data-item data-status="sos" href="zdrowie/zadlawienie-kosc-w-przelyku.html">
+          <div class="item-head"><span class="item-icon">🚨</span><span class="status-pill toxic">PILNE SOS</span></div>
+          <h3>1. Zadławienie / Kość w przełyku</h3>
+          <p>Pies charczy, trze łapami pysk, dusi się. Chwyt Heimlicha dla psa!</p>
+        </a>
+        <a class="item-card" data-item data-status="sos" href="zdrowie/zjedzenie-czekolady-lub-ksylitolu.html">
+          <div class="item-head"><span class="item-icon">🚨</span><span class="status-pill toxic">TRUCIZNA</span></div>
+          <h3>2. Zjedzenie Czekolady lub Ksylitolu</h3>
+          <p>Złote 2 godziny na wywołanie wymiotów w lecznicy zanim toksyna przejdzie do krwi.</p>
+        </a>
+        <a class="item-card" data-item data-status="sos" href="zdrowie/udar-cieplny-przegrzanie.html">
+          <div class="item-head"><span class="item-icon">🚨</span><span class="status-pill toxic">STAN AGONALNY</span></div>
+          <h3>3. Udar Cieplny (Przegrzanie)</h3>
+          <p>Szczególnie groźne u Shih Tzu, Mopsów i Buldogów. Zakaz polewania lodowatą wodą!</p>
+        </a>
+        <a class="item-card" data-item data-status="sos" href="zdrowie/skret-zoladka-twardy-brzuch.html">
+          <div class="item-head"><span class="item-icon">🚨</span><span class="status-pill toxic">Operacja ratująca życie</span></div>
+          <h3>4. Skręt Żołądka (Twardy brzuch)</h3>
+          <p>Pieniste puste odruchy wymiotne, brzuch napięty jak bęben. Natychmiastowa operacja chirurgiczna!</p>
+        </a>
+        <a class="item-card" data-item data-status="sos" href="zdrowie/ukaszenie-osy-pszczoly.html">
+          <div class="item-head"><span class="item-icon">🚨</span><span class="status-pill toxic">Obrzęk krtani</span></div>
+          <h3>5. Ukąszenie Osy / Pszczoły</h3>
+          <p>Obrzęk pyszczka, trudności z oddychaniem. Ryzyko zablokowania dróg oddechowych.</p>
+        </a>
+        <a class="item-card" data-item data-status="sos" href="zdrowie/zjedzenie-trucizny-wegiel-aktywny.html">
+          <div class="item-head"><span class="item-icon">🚨</span><span class="status-pill safe">Węgiel medyczny</span></div>
+          <h3>6. Zjedzenie Trucizny (Węgiel Aktywny)</h3>
+          <p>Precyzyjna dawka węgla aktywnego (1-4g/kg) wiążącego toksyny w żołądku.</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/trzepanie-uszami-drapanie-otitis-externa.html">
+          <div class="item-head"><span class="item-icon">👂</span><span class="status-pill toxic">Alarm</span></div>
+          <h3>Trzepanie uszami &amp; Drapanie (Otitis externa)</h3>
+          <p>Zapalenie ucha &amp; Drożdżaki Malassezia / Bakterie</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/saneczkowanie-zapalenie-gruczolow-okoloodbytowych.html">
+          <div class="item-head"><span class="item-icon">🐕</span><span class="status-pill amber">Sprawdź</span></div>
+          <h3>Saneczkowanie (Zapalenie gruczołów okołoodbytowych)</h3>
+          <p>Zatkane zatoki okołoodbytowe i ryzyko bolesnego ropnia</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/krew-w-kale-hematochezja-vs-melena.html">
+          <div class="item-head"><span class="item-icon">🩸</span><span class="status-pill toxic">Pilne</span></div>
+          <h3>Krew w Kale (Hematochezja vs Melena)</h3>
+          <p>Różnica między Colitis (świeża krew) a Meleną (strawiona krew)</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/wymioty-zolcia-na-czczo-syndrom-brs.html">
+          <div class="item-head"><span class="item-icon">🟡</span><span class="status-pill amber">Syndrom BRS</span></div>
+          <h3>Wymioty Żółcią na czczo (Syndrom BRS)</h3>
+          <p>Poranne mdłości i żółta piana z pustego żołądka</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/kaszel-wsteczny-reverse-sneezing.html">
+          <div class="item-head"><span class="item-icon">👃</span><span class="status-pill safe">Skurcz krtani</span></div>
+          <h3>Kaszel Wsteczny (Reverse Sneezing)</h3>
+          <p>Reverse Sneezing – jak zatrzymać atak w 5 sekund</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/zapasc-tchawicy-gesi-kaszel.html">
+          <div class="item-head"><span class="item-icon">🫁</span><span class="status-pill toxic">Rasy małe</span></div>
+          <h3>Zapaść Tchawicy (Gęsi kaszel)</h3>
+          <p>Shih Tzu, York, Pomeranian, Maltańczyk – zakaz obroży</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/zwichniecie-rzepki-patella-luxation.html">
+          <div class="item-head"><span class="item-icon">🦵</span><span class="status-pill amber">Stopnie 1-4</span></div>
+          <h3>Zwichnięcie Rzepki (Patella Luxation)</h3>
+          <p>Skakanie na trzech łapkach u ras małych i miniaturowych</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/blade-lub-zolte-dziasla-apatia.html">
+          <div class="item-head"><span class="item-icon">⚪</span><span class="status-pill toxic">Zagrożenie życia</span></div>
+          <h3>Blade lub Żółte Dziąsła &amp; Apatia</h3>
+          <p>Sprawdź kolor dziąseł teraz! Norma to kolor różowy</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/polidypsja-i-poliuria-pije-za-duzo-wody-i-sika.html">
+          <div class="item-head"><span class="item-icon">💧</span><span class="status-pill toxic">Poliuria</span></div>
+          <h3>Polidypsja i Poliuria (Pije za dużo wody i sika)</h3>
+          <p>Pies wypija ponad 100 ml wody na 1 kg masy ciała</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/rdzawe-zacieki-lzawiace-oczy-epifora.html">
+          <div class="item-head"><span class="item-icon">👁️</span><span class="status-pill safe">Okulistyka</span></div>
+          <h3>Rdzawe Zacieki &amp; Łzawiące Oczy (Epifora)</h3>
+          <p>Maltańczyk, Shih Tzu, Pudel – wyeliminuj kurczaka</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/wylizywanie-lap-swiad-skory.html">
+          <div class="item-head"><span class="item-icon">🐾</span><span class="status-pill amber">Świąd</span></div>
+          <h3>Wylizywanie Łap &amp; Świąd Skóry</h3>
+          <p>Alergia pokarmowa vs środowiskowa (Atopia)</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/odwodnienie-organizmu-test-faldu-na-karku.html">
+          <div class="item-head"><span class="item-icon">🏜️</span><span class="status-pill safe">Diagnostyka</span></div>
+          <h3>Odwodnienie Organizmu (Test fałdu na karku)</h3>
+          <p>Jak sprawdzić w 3 sekundy czy pies potrzebuje kroplówki</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/ropomacicze-pyometra-po-cieczce.html">
+          <div class="item-head"><span class="item-icon">🚨</span><span class="status-pill toxic">Zagrożenie życia</span></div>
+          <h3>Ropomacicze (Pyometra po cieczce)</h3>
+          <p>Wzmożone pragnienie, powiększony brzuch, ryzyko sepsy</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/parwowiroza-psia-tyfus-cpv-2.html">
+          <div class="item-head"><span class="item-icon">🦠</span><span class="status-pill toxic">Stan krytyczny</span></div>
+          <h3>Parwowiroza (Psia tyfus / CPV-2)</h3>
+          <p>Krwawa biegunka o metalicznym zapachu i uporczywe wymioty</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/nosowka-psa-canine-distemper-cdv.html">
+          <div class="item-head"><span class="item-icon">🤒</span><span class="status-pill toxic">Zakaźna</span></div>
+          <h3>Nosówka Psa (Canine Distemper / CDV)</h3>
+          <p>Ropny wypływ z nosa i oczu, gorączka, twarde opuszki łap i tiki nerwowe</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/kaszel-kenelowy-zakazne-zapalenie-tchawicy.html">
+          <div class="item-head"><span class="item-icon">🗣️</span><span class="status-pill amber">Zaraźliwy</span></div>
+          <h3>Kaszel Kenelowy (Zakaźne zapalenie tchawicy)</h3>
+          <p>Suchy, napadowy kaszel „jakby psu utknęła ość w gardle” + biała piana</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/babeszjoza-piroplazmoza-odkleszczowa.html">
+          <div class="item-head"><span class="item-icon">🕷️</span><span class="status-pill toxic">Ratunek w 24h</span></div>
+          <h3>Babeszjoza (Piroplazmoza odkleszczowa)</h3>
+          <p>Gorączka 40.5°C, apatia, żółte dziąsła i mocz w kolorze ciemnego piwa</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/borelioza-i-anaplazmoza-choroby-odkleszczowe.html">
+          <div class="item-head"><span class="item-icon">🦟</span><span class="status-pill amber">Odkleszczowa</span></div>
+          <h3>Borelioza i Anaplazmoza (Choroby odkleszczowe)</h3>
+          <p>Opuchnięte stawy, kulawizna raz jednej raz drugiej łapy, spadek płytek krwi</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/leptospiroza-zakazenie-z-kaluz-i-od-gryzoni.html">
+          <div class="item-head"><span class="item-icon">🐀</span><span class="status-pill toxic">Zoonoza</span></div>
+          <h3>Leptospiroza (Zakażenie z kałuż i od gryzoni)</h3>
+          <p>Picie wody z kałuż – ostra niewydolność nerek i wątroby oraz żółtaczka</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/giardioza-lamblioza-giardia-intestinalis.html">
+          <div class="item-head"><span class="item-icon">🔬</span><span class="status-pill amber">Częste u szczeniąt</span></div>
+          <h3>Giardioza (Lamblioza – Giardia intestinalis)</h3>
+          <p>Nawracające, cuchnące biegunki ze śluzem i galaretą, gazy i chudnięcie</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/choroba-aujeszkyego-wscieklizna-rzekoma.html">
+          <div class="item-head"><span class="item-icon">🥩</span><span class="status-pill toxic">100% Śmiertelna</span></div>
+          <h3>Choroba Aujeszkyego (Wścieklizna rzekoma)</h3>
+          <p>Herpeswirus świni (SHV-1) – szaleńczy świąd pyszczka i porażenie mózgu</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/glistnica-i-tasiemczyca-robaczyca-jelitowa.html">
+          <div class="item-head"><span class="item-icon">🪱</span><span class="status-pill amber">Pasożyty</span></div>
+          <h3>Glistnica i Tasiemczyca (Robaczyca jelitowa)</h3>
+          <p>Wzdęty „żabi brzuszek” u szczeniaka, nitki jak spaghetti w kale, czkawka</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/skret-i-rozszerzenie-zoladka-gdv.html">
+          <div class="item-head"><span class="item-icon">🎈</span><span class="status-pill toxic">Stan krytyczny</span></div>
+          <h3>Skręt i Rozszerzenie Żołądka (GDV)</h3>
+          <p>Pies próbuje zwymiotować ale nic nie leci, brzuch rośnie jak balon!</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/ostre-zapalenie-trzustki-pancreatitis.html">
+          <div class="item-head"><span class="item-icon">🥞</span><span class="status-pill toxic">Ostry ból</span></div>
+          <h3>Ostre Zapalenie Trzustki (Pancreatitis)</h3>
+          <p>Pozycja „modlącego się psa”, gwałtowne wymioty, gorączka i ból brzucha</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/zewnatrzwydzielnicza-niewydolnosc-trzustki-epi.html">
+          <div class="item-head"><span class="item-icon">📉</span><span class="status-pill amber">Przewlekła</span></div>
+          <h3>Zewnątrzwydzielnicza Niewydolność Trzustki (EPI)</h3>
+          <p>Pies ma wilczy apetyt, a chudnie w oczach + obfite, żółto-szare stolce</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/cialo-obce-i-niedroznosc-jelit-ileus.html">
+          <div class="item-head"><span class="item-icon">🧸</span><span class="status-pill toxic">Chirurgia</span></div>
+          <h3>Ciało Obce i Niedrożność Jelit (Ileus)</h3>
+          <p>Chlustające wymioty nawet po wypiciu wody, brak kupy i silny ból brzucha</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/krwotoczne-zapalenie-zoladka-i-jelit-ahds-hge.html">
+          <div class="item-head"><span class="item-icon">🍓</span><span class="status-pill toxic">Rasy małe</span></div>
+          <h3>Krwotoczne Zapalenie Żołądka i Jelit (AHDS / HGE)</h3>
+          <p>Nagła, obfita krwawa biegunka u Yorka, Shih Tzu, Maltańczyka lub Pudla</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/nieswoiste-zapalenie-jelit-ibd-enteropatia.html">
+          <div class="item-head"><span class="item-icon">🔄</span><span class="status-pill amber">Gastrologia</span></div>
+          <h3>Nieswoiste Zapalenie Jelit (IBD / Enteropatia)</h3>
+          <p>Nawracające biegunki, wymioty, głośne bulgotanie w brzuchu i alergie</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/niewydolnosc-watroby-zespolenie-wrotno-oboczne-shunt.html">
+          <div class="item-head"><span class="item-icon">🧪</span><span class="status-pill toxic">Hepatologia</span></div>
+          <h3>Niewydolność Wątroby &amp; Zespolenie Wrotno-Oboczne (Shunt)</h3>
+          <p>Ospałość i „chodzenie po ścianach” po zjedzeniu mięsa, słaby wzrost szczeniaka</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/ostre-zatrucie-pokarmowe-ksylitol-czekolada-winogrona.html">
+          <div class="item-head"><span class="item-icon">🍫</span><span class="status-pill toxic">Toksyna!</span></div>
+          <h3>Ostre Zatrucie Pokarmowe (Ksylitol, Czekolada, Winogrona)</h3>
+          <p>Drżenia mięśni, ślinotok, zapaść cukrowa lub ostra martwica nerek</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/hot-spot-ostre-saczace-zapalenie-skory.html">
+          <div class="item-head"><span class="item-icon">🔥</span><span class="status-pill toxic">Bolesna rana</span></div>
+          <h3>Hot Spot (Ostre sączące zapalenie skóry)</h3>
+          <p>Okrągła, żywoczerwona, mokra i piekąca rana wygryziona przez psa w jedną noc</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/nuzyca-demodekoza-demodex-canis.html">
+          <div class="item-head"><span class="item-icon">👓</span><span class="status-pill amber">Pasożyt skóry</span></div>
+          <h3>Nużyca (Demodekoza – Demodex canis)</h3>
+          <p>Przerzedzenie sierści wokół oczu, pyszczka i na przednich łapkach</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/swierzb-skorny-i-uszny-sarcoptes-otodectes.html">
+          <div class="item-head"><span class="item-icon">🦀</span><span class="status-pill toxic">Silny świąd</span></div>
+          <h3>Świerzb Skórny i Uszny (Sarcoptes / Otodectes)</h3>
+          <p>Szaleńcze drapanie brzegów uszu, łokci i brzucha lub fusy od kawy w uchu</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/atopowe-zapalenie-skory-azs-atopia.html">
+          <div class="item-head"><span class="item-icon">🌸</span><span class="status-pill amber">Alergologia</span></div>
+          <h3>Atopowe Zapalenie Skóry (AZS / Atopia)</h3>
+          <p>Przewlekłe drapanie pyska, pach, pachwin i lizanie łap u psów 1–3 letnich</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/grzybica-skory-dermatofitoza-microsporum.html">
+          <div class="item-head"><span class="item-icon">🍄</span><span class="status-pill amber">Zaraźliwa</span></div>
+          <h3>Grzybica Skóry (Dermatofitoza / Microsporum)</h3>
+          <p>Plackowate wyłysienia z ułamanymi włosami i czerwoną obwódką</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/alergiczne-pchle-zapalenie-skory-apzs.html">
+          <div class="item-head"><span class="item-icon">🦟</span><span class="status-pill amber">Dermatologia</span></div>
+          <h3>Alergiczne Pchle Zapalenie Skóry (APZS)</h3>
+          <p>Wygryzanie sierści i strupki na grzbiecie u nasady ogona oraz na udach</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/klos-trawy-w-lapie-lub-uchu-czyrak-miedzypalcowy.html">
+          <div class="item-head"><span class="item-icon">🌾</span><span class="status-pill toxic">Ciało obce</span></div>
+          <h3>Kłos Trawy w Łapie lub Uchu (Czyrak międzypalcowy)</h3>
+          <p>Czerwony, pękający bąbel między palcami łapy lub nagłe trzepanie głową po spacerze</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/dyskopatia-kregoslupa-ivdd-wypadniecie-dysku.html">
+          <div class="item-head"><span class="item-icon">🦴</span><span class="status-pill toxic">Neurochirurgia</span></div>
+          <h3>Dyskopatia Kręgosłupa (IVDD / Wypadnięcie dysku)</h3>
+          <p>Wygięty w pałąk grzbiet, pisk przy braniu na ręce, plątanie się lub paraliż tylnych łap</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/dysplazja-stawow-biodrowych-i-lokciowych-hd-ed.html">
+          <div class="item-head"><span class="item-icon">🦮</span><span class="status-pill amber">Ortopedia</span></div>
+          <h3>Dysplazja Stawów Biodrowych i Łokciowych (HD / ED)</h3>
+          <p>„Króliczy bieg” (odbijanie się obiema tylnymi łapami naraz), kołysanie biodrami</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/zerwanie-wiezadla-krzyzowego-przedniego-ccl.html">
+          <div class="item-head"><span class="item-icon">🦿</span><span class="status-pill toxic">Urwane więzadło</span></div>
+          <h3>Zerwanie Więzadła Krzyżowego Przedniego (CCL)</h3>
+          <p>Nagła kulawizna po wyskoku/biegach + odstawianie tylnej łapy w bok przy siadaniu</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/mlodziencze-zapalenie-kosci-panosteitis-bole-wzrostowe.html">
+          <div class="item-head"><span class="item-icon">📈</span><span class="status-pill amber">Okres wzrostu</span></div>
+          <h3>Młodzieńcze Zapalenie Kości (Panosteitis / Bóle wzrostowe)</h3>
+          <p>Wędrująca kulawizna u młodego Owczarka, Labradora lub Dogue de Bordeaux</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/choroba-legg-calv-perthesa-martwica-glowki-kosci-udowej.html">
+          <div class="item-head"><span class="item-icon">🦴</span><span class="status-pill toxic">Rasy Toy</span></div>
+          <h3>Choroba Legg-Calvé-Perthesa (Martwica główki kości udowej)</h3>
+          <p>Narastająca kulawizna tylnej łapy i zanik mięśni uda u Yorka, Pudla, Maltańczyka, Pinczera</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/zwyrodnienie-stawow-osteoarthritis-artroza.html">
+          <div class="item-head"><span class="item-icon">🧓</span><span class="status-pill amber">Stawy</span></div>
+          <h3>Zwyrodnienie Stawów (Osteoarthritis / Artroza)</h3>
+          <p>Sztywność łap rano po wstaniu z legowiska, niechęć do schodów i skakania</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/choroba-zastawki-mitralnej-serca-mvd-endokardioza.html">
+          <div class="item-head"><span class="item-icon">🫀</span><span class="status-pill toxic">Kardiologia</span></div>
+          <h3>Choroba Zastawki Mitralnej Serca (MVD / Endokardioza)</h3>
+          <p>Kaszel nad ranem lub po radości, szybszy oddech w czasie snu (&gt;30/min)</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/kardiomiopatia-rozstrzeniowa-dcm.html">
+          <div class="item-head"><span class="item-icon">💔</span><span class="status-pill toxic">Duże rasy</span></div>
+          <h3>Kardiomiopatia Rozstrzeniowa (DCM)</h3>
+          <p>Nagłe omdlenia, nietolerancja wysiłku, arytmia i powiększenie brzucha</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/syndrom-brachycefaliczny-boas-plaski-pyszczek.html">
+          <div class="item-head"><span class="item-icon">🐽</span><span class="status-pill amber">Drogi oddechowe</span></div>
+          <h3>Syndrom Brachycefaliczny (BOAS – Płaski pyszczek)</h3>
+          <p>Wąskie dziurki w nosie, głośne chrapanie, duszność i przegrzewanie w upały</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/padaczka-idiopatyczna-atak-drgawek-epilepsja.html">
+          <div class="item-head"><span class="item-icon">⚡</span><span class="status-pill toxic">Neurologia</span></div>
+          <h3>Padaczka Idiopatyczna (Atak Drgawek / Epilepsja)</h3>
+          <p>Utrata przytomności, sztywność łap, „wiosłowanie” w powietrzu i ślinotok</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/zespol-przedsionkowy-vestibular-syndrome-blednik.html">
+          <div class="item-head"><span class="item-icon">🌀</span><span class="status-pill amber">Równowaga</span></div>
+          <h3>Zespół Przedsionkowy (Vestibular Syndrome / Błędnik)</h3>
+          <p>Nagłe przekrzywienie głowy, chodzenie w kółko, przewracanie się i oczopląs</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/niedoczynnosc-tarczycy-hypothyreosis.html">
+          <div class="item-head"><span class="item-icon">🦋</span><span class="status-pill amber">Endokrynologia</span></div>
+          <h3>Niedoczynność Tarczycy (Hypothyreosis)</h3>
+          <p>Tycie „z powietrza”, senność, szukanie ciepła, wyłysienia na bokach i „szczurzy ogon”</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/cukrzyca-i-zespol-cushinga-nadczynnosc-nadnerczy.html">
+          <div class="item-head"><span class="item-icon">🍬</span><span class="status-pill toxic">Hormony</span></div>
+          <h3>Cukrzyca i Zespół Cushinga (Nadczynność nadnerczy)</h3>
+          <p>Ogromne pragnienie, wilczy apetyt, obwisły „żabi brzuch” lub nagłe zmętnienie oczu (zaćma)</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/wrzod-rogowki-wypadniecie-trzeciej-powieki-cherry-eye.html">
+          <div class="item-head"><span class="item-icon">🍒</span><span class="status-pill toxic">Pilne oko!</span></div>
+          <h3>Wrzód Rogówki &amp; Wypadnięcie Trzeciej Powieki (Cherry Eye)</h3>
+          <p>Mrużenie i niebieskie zmętnienie oka (wrzód) lub różowy guzek w kąciku („wiśniowe oko”)</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/zapalenie-pecherza-i-kamica-moczowa-struwity-oksalaty.html">
+          <div class="item-head"><span class="item-icon">🚽</span><span class="status-pill toxic">Urologia</span></div>
+          <h3>Zapalenie Pęcherza i Kamica Moczowa (Struwity / Oksalaty)</h3>
+          <p>Kropelkowanie moczem co 2 minuty, różowy mocz lub całkowite zatkanie cewki u samca</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/niewydolnosc-nerek-przewlekla-pnn-i-ostra-aki.html">
+          <div class="item-head"><span class="item-icon">🫘</span><span class="status-pill toxic">Nefrologia</span></div>
+          <h3>Niewydolność Nerek (Przewlekła PNN i Ostra AKI)</h3>
+          <p>Zapach amoniaku/moczu z pyska, brak apetytu, wymioty pianą, nadżerki na dziąsłach</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/przetrwale-zeby-mleczne-podwojne-kly-u-szczeniaka.html">
+          <div class="item-head"><span class="item-icon">🦷</span><span class="status-pill amber">Stomatologia</span></div>
+          <h3>Przetrwałe Zęby Mleczne („Podwójne kły” u szczeniaka)</h3>
+          <p>Kieł stały wyrósł obok kła mlecznego – ryzyko krzywego zgryzu i kamienia</p>
+        </a>
+        <a class="item-card" data-item data-status="symptoms" href="zdrowie/zapalenie-gruczolu-mlekowego-mastitis-wnetrostwo.html">
+          <div class="item-head"><span class="item-icon">🍼</span><span class="status-pill amber">Rozród</span></div>
+          <h3>Zapalenie Gruczołu Mlekowego (Mastitis) &amp; Wnętrostwo</h3>
+          <p>Gorące, twarde i bolesne sutki u suczki lub brak jądra w mosznie u szczeniaka</p>
+        </a>
+        <a class="item-card" data-item data-status="grooming" href="zdrowie/pazurki-obcinanie-miazga.html">
+          <div class="item-head"><span class="item-icon">🐾</span><span class="status-pill safe">Co 2-3 tyg.</span></div>
+          <h3>Pazurki: Obcinanie &amp; Miazga</h3>
+          <p>Jak nie przeciąć nerwu i naczynia (rdzenia quick)</p>
+        </a>
+        <a class="item-card" data-item data-status="grooming" href="zdrowie/mycie-zebow-pasta-enzymatyczna.html">
+          <div class="item-head"><span class="item-icon">🪥</span><span class="status-pill safe">Higiena</span></div>
+          <h3>Mycie Zębów &amp; Pasta Enzymatyczna</h3>
+          <p>Zakaz ludzkiej pasty z fluorem i ksylitolem!</p>
+        </a>
+        <a class="item-card" data-item data-status="grooming" href="zdrowie/pielegnacja-fald-skornych.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill amber">Codziennie</span></div>
+          <h3>Pielęgnacja Fałd Skórnych</h3>
+          <p>Mopsy, Buldogi i Shih Tzu – ochrona przed Malassezia</p>
+        </a>
+        <a class="item-card" data-item data-status="grooming" href="zdrowie/ochrona-lap-przed-sola-zima.html">
+          <div class="item-head"><span class="item-icon">❄️</span><span class="status-pill safe">Ochrona opuszek</span></div>
+          <h3>Ochrona Łap przed Solą &amp; Zimą</h3>
+          <p>Sól drogowa i chemia wyżerają poduszki łap</p>
+        </a>
+        <a class="item-card" data-item data-status="grooming" href="zdrowie/wlosy-w-uszach-puder.html">
+          <div class="item-head"><span class="item-icon">👂</span><span class="status-pill toxic">Otitis externa</span></div>
+          <h3>Włosy w uszach &amp; Puder</h3>
+          <p>Dlaczego rosną i jak to robić bezpiecznie</p>
+        </a>
+        <a class="item-card" data-item data-status="grooming" href="zdrowie/przemywanie-oczu-kucyk.html">
+          <div class="item-head"><span class="item-icon">👁️</span><span class="status-pill safe">Codziennie rano</span></div>
+          <h3>Przemywanie Oczu &amp; Kucyk</h3>
+          <p>Zacieki i ochrona przed wrzodem oka</p>
+        </a>
+        <a class="item-card" data-item data-status="grooming" href="zdrowie/wlosy-miedzy-poduszkami-lap.html">
+          <div class="item-head"><span class="item-icon">🐾</span><span class="status-pill amber">Co 3-4 tyg.</span></div>
+          <h3>Włosy między poduszkami łap</h3>
+          <p>Poślizgi na panelach i stany zapalne</p>
+        </a>
+        <a class="item-card" data-item data-status="grooming" href="zdrowie/higiena-brody-po-jedzeniu.html">
+          <div class="item-head"><span class="item-icon">🥣</span><span class="status-pill safe">Po posiłku</span></div>
+          <h3>Higiena Brody po jedzeniu</h3>
+          <p>Czerwone zabarwienie i przykry zapach</p>
+        </a>
+        <a class="item-card" data-item data-status="vaccines" href="zdrowie/badanie-krwi-morfologia-biochemia.html">
+          <div class="item-head"><span class="item-icon">🩸</span><span class="status-pill toxic">Kluczowe</span></div>
+          <h3>Badanie Krwi: Morfologia + Biochemia</h3>
+          <p>Nerki, wątroba, glukoza i tarczyca – wczesna diagnostyka</p>
+        </a>
+        <a class="item-card" data-item data-status="vaccines" href="zdrowie/badanie-kalu-na-giardie-elisa.html">
+          <div class="item-head"><span class="item-icon">🔬</span><span class="status-pill amber">Diagnostyka</span></div>
+          <h3>Badanie Kału na Giardię (ELISA)</h3>
+          <p>Nawracający śluz – zwykła tabletka nie niszczy Giardii!</p>
+        </a>
+        <a class="item-card" data-item data-status="vaccines" href="zdrowie/kardiologia-echo-serca-usg.html">
+          <div class="item-head"><span class="item-icon">🫀</span><span class="status-pill safe">Serce</span></div>
+          <h3>Kardiologia: Echo Serca (USG)</h3>
+          <p>Endokardioza zastawki mitralnej MVD u ras małych i DCM u dużych</p>
+        </a>
+        <a class="item-card" data-item data-status="vaccines" href="zdrowie/kalendarz-szczepien-szczeniaka.html">
+          <div class="item-head"><span class="item-icon">💉</span><span class="status-pill safe">Ochrona życia</span></div>
+          <h3>Kalendarz Szczepień Szczeniaka</h3>
+          <p>Harmonogram szczepień szczeniąt i kwarantanna</p>
+        </a>
+        <a class="item-card" data-item data-status="vaccines" href="zdrowie/kleszcze-pchly-babeszjoza.html">
+          <div class="item-head"><span class="item-icon">🕷️</span><span class="status-pill toxic">Cały rok</span></div>
+          <h3>Kleszcze &amp; Pchły (Babeszjoza)</h3>
+          <p>Krople spot-on, obroża lub tabletka od 8. tygodnia życia</p>
+        </a>
+        <a class="item-card" data-item data-status="vaccines" href="zdrowie/stomatologia-sanacja-w-narkozie.html">
+          <div class="item-head"><span class="item-icon">🦷</span><span class="status-pill safe">Profilaktyka</span></div>
+          <h3>Stomatologia: Sanacja w narkozie</h3>
+          <p>Usuwanie kamienia ultradźwiękami w narkozie wziewnej</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- 37 RAS PL -->
+    <section id="breeds-section" class="section">
+      <h2 class="section-title">🐕 37 Profili Ras Psów (w tym Polskie Rasy FCI)</h2>
+      <p class="section-sub">Specyfika żywienia, wrażliwe punkty zdrowotne i pielęgnacja dopasowana do rasy:</p>
+      <div class="filter-bar">
+        <input data-search class="input" style="max-width: 340px;" type="search" placeholder="Szukaj rasy (np. Shih Tzu, Buldog, Labrador, Maltańczyk)..." />
+        <span data-count style="font-size: 0.85rem; color: var(--muted);"></span>
+      </div>
+      <div class="items-grid">
+        <a class="item-card" data-item data-status="all" href="rasy/shih-tzu.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Shih Tzu</h3>
+          <p>👂 Włosy w uszach: Wymagają wyrywania i pudru co 2-3 tyg., by zapobiec bolesnemu zapaleniu ucha.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/maltanczyk.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Maltańczyk</h3>
+          <p>🍗 Skrajna nietolerancja drobiu: Kurczak wywołuje rdzawe zacieki pod oczami i świąd uszu. Wybieraj indyka, jagnięcinę lub królika.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/buldog-francuski.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Buldog Francuski</h3>
+          <p>🫁 Brachycefalik: Płaski pyszczek – szczeniak szybko się męczy w upały, miska powinna być spłaszczona lub labirynt.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/yorkshire-terrier.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Yorkshire Terrier</h3>
+          <p>🍬 Ryzyko hipoglikemii: U małego szczeniaka Yorka spadek cukru we krwi bywa groźny – karm regularnie o stałych porach.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/mops.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Mops</h3>
+          <p>🫁 Zespół Brachycefaliczny (BOAS): Chrapanie, mała tolerancja na upały, zakaz forsownych spacerów w słońcu.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/cavalier-king-charles.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Cavalier King Charles</h3>
+          <p>❤️ Serce: Kontrola osłuchowa u weta przy każdym szczepieniu (MVD).</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/chihuahua.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Chihuahua</h3>
+          <p>⚠️ Ekstremalnie mały żołądek: Podawaj jednorazowo zaledwie 1-2 łyżki karmy w pierwszych miesiącach.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/pomeranian.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Pomeranian</h3>
+          <p>🫁 Zapaść tchawicy: Wyprowadzaj wyłącznie na szelkach bezuciskowych (zakaz obroży!).</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/pudel-miniaturowy.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Pudel Miniaturowy</h3>
+          <p>🐩 Włos zamiast sierści: Nie linieje, idealny dla alergików, ale wymaga strzyżenia co 6-8 tygodni.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/corgi-pembroke.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Corgi Pembroke</h3>
+          <p>🦴 Długi tułów i krótkie łapki: Ryzyko dyskopatii kręgosłupa – zakaz skakania z kanapy i schodów w wieku szczenięcym.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/jamnik.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Jamnik</h3>
+          <p>🦴 Kręgosłup (IVDD): Bezwzględny zakaz wchodzenia i schodzenia po schodach w wieku szczenięcym!</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/west-highland-white-terrier.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>West Highland White Terrier</h3>
+          <p>🌾 Alergie skórne (Atopia): Skrajna wrażliwość na białka drobiowe i zboża. Monoproteina: jagnięcina, dziczyzna lub ryba.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/jack-russell-terrier.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Jack Russell Terrier</h3>
+          <p>⚡ Wulkan energii: Wymaga dużej dawki ruchu i zadań węchowych.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/bichon-frise.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Bichon Frise</h3>
+          <p>🐩 Biały jedwabisty włos: Brak podszerstka, skłonność do zacieków łzowych – zakaz kurczaka i sztucznych barwników.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/boston-terrier.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Boston Terrier</h3>
+          <p>👁️ Duże, wypukłe oczy: Ryzyko mechanicznych uszkodzeń rogówki podczas zabaw.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/polski-owczarek-nizinny.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Polski Owczarek Nizinny</h3>
+          <p>🐑 Gęsta szata z podszerstkiem: Wymaga regularnego rozczesywania do samej skóry, by uniknąć filcowania.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/polski-owczarek-podhalanski.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Polski Owczarek Podhalański</h3>
+          <p>🦴 Bardzo duża masa ciała: Wolny, kontrolowany wzrost w pierwszym roku życia – ochrona przed dysplazją stawów.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/gonczy-polski.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Gończy Polski</h3>
+          <p>⚡ Wysokie zapotrzebowanie energetyczne: Pies pracujący – karma wysokoenergetyczna z dużą zawartością czystego mięsa.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/ogar-polski.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Ogar Polski</h3>
+          <p>🥣 Skłonność do nadwagi: Spokojny charakter sprzyja odkładaniu tłuszczu – precyzyjne odważanie porcji karmy.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/polski-spaniel-mysliwski.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Polski Spaniel Myśliwski</h3>
+          <p>🌾 Uszy i zarośla: Skłonność do wbijania się kłosów traw w długie włosy na uszach i łapach.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/labrador-retriever.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Labrador Retriever</h3>
+          <p>🦴 Szybki wzrost: Nie przekarmiaj kalorycznie, by stawy nadążały za wzrostem masy ciała.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/golden-retriever.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Golden Retriever</h3>
+          <p>🐕 Wrażliwa skóra: Skłonność do alergii na pchły i pokarmy – suplementuj kwasy Omega-3.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/owczarek-niemiecki.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Owczarek Niemiecki</h3>
+          <p>🦴 Biodra i łokcie: Karma z glukozaminą i chondroityną w okresie intensywnego wzrostu.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/bernenski-pies-pasterski.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Berneński Pies Pasterski</h3>
+          <p>🦴 Błyskawiczny przyrost masy: W 6. miesiącu waży ponad 25 kg – karma z optymalnym stosunkiem wapnia do fosforu (1.2:1).</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/border-collie.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Border Collie</h3>
+          <p>🧬 Mutacja genu MDR1: Nadwrażliwość na niektóre leki (np. Iwermektynę) – zawsze zgłaszaj rasę przed podaniem leków!</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/beagle.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Beagle</h3>
+          <p>👃 Gen węchu: Na spacerach uważaj na zjadanie resztek z ziemi (ryzyko zatruć!).</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/samoyed.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Samoyed</h3>
+          <p>🤍 Śnieżnobiała szata: Wybór karm bez miedzi i karotenu, by szata nie żółkła.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/siberian-husky.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Siberian Husky</h3>
+          <p>🥩 Wysokie zapotrzebowanie białkowe i tłuszczowe przy dużej aktywności.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/doberman.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Doberman</h3>
+          <p>❤️ Kardiomiopatia rozstrzeniowa (DCM): Wymaga corocznego badania Echo serca i suplementacji tauryny oraz L-karnityny.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/bokser.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Bokser</h3>
+          <p>🫀 Serce i nowotwory: Kontrole weterynaryjne, ochrona przed przegrzaniem latem.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/cane-corso.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Cane Corso</h3>
+          <p>🦁 Potężny molos: Suplementacja chondroprotetyków (glukozamina, chondroityna, kolagen) przez cały okres wzrostu.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/rottweiler.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Rottweiler</h3>
+          <p>🦴 Mocny kościec: Kontrola masy ciała u szczeniaka, by nie obciążać rosnących stawów łokciowych.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/akita-inu.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Akita Inu</h3>
+          <p>🛡️ Choroby autoimmunologiczne: Skłonność do problemów skórnych i alergii – unikać kurczaka, podawać ryby.</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/cocker-spaniel-angielski.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Cocker Spaniel Angielski</h3>
+          <p>👂 Zapalenia uszu: Ciężkie, owłosione uszy nie mają wentylacji – kontroluj zapach i woskowinę co tydzień!</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/sznaucer.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Sznaucer</h3>
+          <p>🥓 Wrażliwa trzustka: Skłonność do zapalenia trzustki (hiperlipidemia) – bezwzględny zakaz tłustych resztek ze stołu!</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/wyzel-weimarski.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Wyżeł Weimarski</h3>
+          <p>💨 Klatka głęboka: Jedna z ras najbardziej narażonych na skręt żołądka (GDV). Zakaz biegania po posiłku!</p>
+        </a>
+        <a class="item-card" data-item data-status="all" href="rasy/mieszaniec-kundelek.html">
+          <div class="item-head"><span class="item-icon">🐶</span><span class="status-pill safe">Profil rasy</span></div>
+          <h3>Mieszaniec / Kundelek</h3>
+          <p>🛡️ Dobra odporność: Szczenięta wielorasowe rzadziej cierpią na wrodzone wady genetyczne.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Mój psiak: Dieta, Zdrowie i AI • Serwis edukacyjny — nie zastępuje wizyty u lekarza weterynarii.</span>
+      <span>
+        <a href="../pl/index.html">Start (PL)</a> ·
+        <a href="../index.html">English (My Pup)</a> ·
+        <a href="https://play.google.com/store/apps/details?id=com.seba7802.zywieniepsa&hl=pl" target="_blank" rel="noopener">Google Play</a> ·
+        <a href="../privacy.html">Polityka prywatności</a>
+      </span>
+    </div>
+  </footer>
+  <script src="../calculator.js"></script>
+</body>
+</html>
